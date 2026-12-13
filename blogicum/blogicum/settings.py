@@ -27,6 +27,11 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
+TEMPLATES_DIR = BASE_DIR / 'templates'
+
+STATICFILES_DIRS = [
+    BASE_DIR / 'static_dev'
+]
 
 # Application definition
 
@@ -56,7 +61,7 @@ ROOT_URLCONF = 'blogicum.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [TEMPLATES_DIR],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
